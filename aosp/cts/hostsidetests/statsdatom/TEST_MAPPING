@@ -1,0 +1,15 @@
+{
+  "presubmit-large" : [
+    {
+      "name" : "CtsStatsdAtomHostTestCases"
+    }
+  ],
+  "presubmit" : [
+    {
+      "name" : "CtsStatsdAtomHostRebootTestCases"
+    },
+    {
+      "name" : "CtsTelecomAtomHostTestCases"
+    }
+  ]
+}

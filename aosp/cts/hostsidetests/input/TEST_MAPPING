@@ -1,0 +1,12 @@
+{
+  "presubmit": [
+    {
+      "name": "CtsInputHostTestCases"
+    }
+  ],
+  "desktop-presubmit": [
+    {
+      "name": "CtsInputHostTestCases"
+    }
+  ]
+}

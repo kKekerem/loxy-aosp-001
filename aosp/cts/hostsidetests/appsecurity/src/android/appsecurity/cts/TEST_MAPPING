@@ -1,0 +1,15 @@
+{
+  "presubmit": [
+    {
+      "name": "CtsPackageManagerSplitHostTestCases",
+      "file_patterns": ["SplitTests\\.java"]
+    },
+    {
+      "name": "CtsInstantAppsHostTestCases_cts_ephemeraltest"
+    },
+    {
+      "name": "CtsPackageManagerIsolatedSplitHostTestCases",
+      "file_patterns": ["IsolatedSplitsTests\\.java"]
+    }
+  ]
+}
